@@ -13,6 +13,9 @@ The Synthesizer will spawn one item every second. The items can spawn one block 
 > [!NOTE]
 > The reason the Synthesizer cannot be harvested is due to limitations in Minecraft. The Synthesizer is actually just a normal Spawner with custom data to spawn an item every second. I would like to allow Synthesizers to be harvested with any Pickaxe without affecting other Spawners. However, this would require reading the custom data of the block when broken. While I thought this would be possible with the [`minecraft:location_check` predicate](https://minecraft.wiki/w/Predicate#JSON_format), it turns out that this is checked _after_ the block is broken. For now, I decided to simply not have the Synthesizer drop anything when broken. In the future, if there are ways I can selectively set the loot table, I will update the datapack to allow picking up a placed Synthesizer.
 
+> [!TIP]
+> The Synthesizer will copy all the NBT of the generated item. This allows synthesizing entire Shulker Boxes full of items, or Bundles with their contents. Because both Synthesizers and Tuners are expensive, I recommend getting all the materials to make more of each, then putting all those in a Shulker Box and synthesizing that early on.
+
 ### Tuner
 
 An enhanced Glow Item Frame, powered by amplifying the vibrations of Echo Shards through Amethyst Shards. The Tuner can be used to set the synthesis item in a Synthesizer. First, place a Tuner on any side of a Synthesizer. Then, simply place the item to synthesize in the Tuner! The Tuner and original item will be dropped, and the Tuner will revert to a regular Glow Item Frame as its power has been spent. A Synthesizer can be tuned repeatedly to change the item it generates. The Tuner is very fragile, breaking it even if unused will cause it to revert to a regular Glow Item Frame.
