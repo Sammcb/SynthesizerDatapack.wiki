@@ -24,3 +24,19 @@ An enhanced Glow Item Frame, powered by amplifying the vibrations of Echo Shards
 > The reason the Tuner reverts to a regular Glow Item Frame when broken is actually due to a limitation in Minecraft. Some entities (Glow Item Frame, Item Frame, etc.) have a bug where they lose custom data set on them when broken. I would prefer to have the Tuner keep the custom data when broken, so if a fix is made I will update this Wiki.
 >
 > Additionally, the reason the Tuner is broken automatically when setting an item is due to limitations in the current [Advancement Function reward](https://minecraft.wiki/w/Advancement_definition#File_format) capabilities. When an item is placed in a Tuner, a custom Advancement is triggered to try and set the item in an associated Synthesizer. To find the item frame, the function needs to just look for the closest Tuner. If I could pass the coordinates from the Advancement, I would not need to break the Tuner. But because I need to look for the closest non-empty Tuner, it helps to ensure that generally only one should exist in a small area around the player at a time.
+
+## Commands
+
+Some Functions are included to emulate the [`give` command](https://minecraft.wiki/w/Commands/give).
+
+To get a Tuner:
+
+```mcfunction
+/function synthesizer:give_tuner
+```
+
+To get a Synthesizer:
+
+```mcfunction
+/function synthesizer:give_synthesizer
+```
